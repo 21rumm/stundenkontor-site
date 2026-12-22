@@ -5,60 +5,198 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Datenschutzerklärung – Stundenkontor</title>
   <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #ffffff;
+      --text: #1f2937;
+      --heading: #111827;
+      --muted: #6b7280;
+      --border: #e5e7eb;
+      --code-bg: #f3f4f6;
+      --link: #1d4ed8;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111827;
+        --text: #e5e7eb;
+        --heading: #f9fafb;
+        --muted: #9ca3af;
+        --border: #374151;
+        --code-bg: #1f2937;
+        --link: #60a5fa;
+      }
+    }
     body {
       font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      line-height: 1.6;
+      line-height: 1.65;
       max-width: 760px;
       margin: 40px auto;
       padding: 0 20px;
-      color: #1f2937;
-      background: #ffffff;
+      color: var(--text);
+      background: var(--bg);
     }
-    h1 { font-size: 1.8rem; margin-bottom: 0.25rem; }
-    .meta { color: #6b7280; font-size: 0.95rem; margin-bottom: 2rem; }
-    h2 { font-size: 1.2rem; margin-top: 1.75rem; color: #111827; }
-    ul { padding-left: 1.25rem; }
+    h1 {
+      font-size: 1.85rem;
+      line-height: 1.25;
+      margin-bottom: 0.25rem;
+      color: var(--heading);
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 2rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--border);
+    }
+    h2 {
+      font-size: 1.18rem;
+      margin-top: 1.9rem;
+      margin-bottom: 0.5rem;
+      color: var(--heading);
+    }
+    p, li {
+      margin-top: 0.4rem;
+    }
+    ul {
+      padding-left: 1.3rem;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.9em;
+      background: var(--code-bg);
+      padding: 0.1rem 0.35rem;
+      border-radius: 4px;
+    }
+    a {
+      color: var(--link);
+    }
+    footer {
+      margin-top: 3rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
   </style>
 </head>
 <body>
-  <h1>Datenschutzerklärung – Stundenkontor</h1>
-  <div class="meta">Stand: Dezember 2026</div>
+  <main>
+    <h1>Datenschutzerklärung – Stundenkontor</h1>
+    <div class="meta">Stand: Dezember 2026 · App-ID: <code>de.stundenkontor.app</code></div>
 
-  <p>
-    Diese Datenschutzerklärung informiert über den Umgang mit Daten bei der Nutzung der Android-App
-    <strong>Stundenkontor</strong>.
-  </p>
+    <p>
+      Diese Datenschutzerklärung informiert dich über den Umgang mit Daten bei der Nutzung der
+      Android-App <strong>Stundenkontor</strong>.
+    </p>
 
-  <h2>1. Lokale Datenspeicherung &amp; kein Konto</h2>
-  <p>
-    Stundenkontor ist für die lokale Nutzung auf dem Gerät ausgelegt. Erfasste Arbeitszeiten, Pausen,
-    Abwesenheiten, Salden, Stundenzettel-Einstellungen und lokale Backups werden auf dem Gerät des
-    Nutzers gespeichert. Es sind weder ein Benutzerkonto noch eine Cloud-Synchronisation erforderlich.
-  </p>
+    <h2>1. Verantwortlicher und Kontakt</h2>
+    <p>
+      Verantwortlich im Sinne der Datenschutz-Grundverordnung (DSGVO) ist:<br />
+      <strong>Ulrich Meier (Eigenbau Code)</strong><br />
+      E-Mail: <a href="mailto:eigenbaucode@gmail.com">eigenbaucode@gmail.com</a>
+    </p>
+    <p>
+      Wenn du mir per E-Mail schreibst, verarbeite ich deine E-Mail-Adresse und deine Nachricht
+      ausschließlich, um dein Anliegen zu beantworten. Anschließend lösche ich diese Daten wieder,
+      sofern keine gesetzlichen Aufbewahrungspflichten bestehen.
+    </p>
 
-  <h2>2. Keine Werbung, kein Tracking &amp; keine Weitergabe im Hintergrund</h2>
-  <p>
-    Die App schaltet keine Werbung und setzt kein Nutzer-Tracking ein. Im Hintergrund werden keine
-    personenbezogenen oder Nutzungsdaten an den Entwickler oder an Dritte übermittelt.
-  </p>
+    <h2>2. Lokale Datenspeicherung &amp; kein Konto</h2>
+    <p>
+      Stundenkontor ist für die lokale Nutzung auf deinem Gerät ausgelegt. Erfasste Arbeitszeiten,
+      Pausen, Abwesenheiten, Salden, Stundenzettel-Einstellungen sowie lokale Backups werden
+      ausschließlich auf deinem Gerät gespeichert. Es sind weder ein Benutzerkonto noch eine eigene
+      Cloud-Synchronisation erforderlich.
+    </p>
 
-  <h2>3. Export und Teilen von Daten</h2>
-  <p>
-    Wenn du Stundenzettel (z. B. als PDF, CSV oder Excel) oder Backups erstellst und über die
-    Funktionen deines Geräts teilst, bestimmst allein du als Nutzer, an welche Stelle oder Person
-    die erzeugte Datei übermittelt wird.
-  </p>
+    <h2>3. Keine Werbung, kein Tracking &amp; keine Internetberechtigung</h2>
+    <p>
+      Die App schaltet keine Werbung und setzt weder Analyse- noch Tracking- oder
+      Absturzanalyse-Tools ein. Sie fordert bewusst keine Android-Internetberechtigung
+      (<code>INTERNET</code>) an und übermittelt im Hintergrund keine personenbezogenen oder
+      Nutzungsdaten an mich oder an Dritte.
+    </p>
 
-  <h2>4. Kontakt</h2>
-  <p>
-    Bei Fragen zum Datenschutz erreichst du den Entwickler unter:
-    <em>[Deine Kontakt-E-Mail-Adresse eintragen]</em>
-  </p>
+    <h2>4. Lokale Benachrichtigungen und Systemberechtigungen</h2>
+    <ul>
+      <li>
+        <strong>Benachrichtigungen (<code>POST_NOTIFICATIONS</code>):</strong> Sofern du dies
+        erlaubst, nutzt die App Benachrichtigungen ausschließlich für lokale Erinnerungen auf deinem
+        Gerät (z. B. offene Schichten oder monatliche Hinweise). Es kommt kein externer Push-Dienst
+        zum Einsatz.
+      </li>
+      <li>
+        <strong>Nach Neustart ausführen (<code>RECEIVE_BOOT_COMPLETED</code>):</strong> Dient
+        ausschließlich dazu, geplante lokale Erinnerungen nach einem Geräteneustart oder App-Update
+        zuverlässig neu einzurichten.
+      </li>
+    </ul>
 
-  <h2>5. Hinweis</h2>
-  <p>
-    Stundenkontor dient der persönlichen Dokumentation geleisteter Zeiten und stellt weder ein
-    Lohnabrechnungsprogramm noch eine rechtliche Beratung dar.
-  </p>
+    <h2>5. Export und Teilen von Daten</h2>
+    <p>
+      Wenn du Stundenzettel (z. B. als PDF, CSV oder Excel) oder Backups erstellst, geschieht dies
+      lokal auf deinem Gerät. Temporäre Exportdateien zum Teilen werden kurzzeitig in einem
+      geschützten Cache-Unterordner der App abgelegt und erst durch dein aktives Teilen mit
+      temporären Zugriffsrechten an die von dir gewählte App übergeben. Du allein bestimmst, an
+      welche Stelle oder Person die erzeugte Datei übermittelt wird.
+    </p>
+
+    <h2>6. Android-Sicherung und Geräteübertragung (Auto Backup)</h2>
+    <p>
+      Sofern du die geräteeigene Sicherungsfunktion in den Android-Systemeinstellungen aktiviert
+      hast, können App-Daten (z. B. die lokale Datenbank und Einstellungen) durch das
+      Betriebssystem automatisch in deinem persönlichen Sicherungskonto (z. B. Google Drive-Backup)
+      gesichert oder bei einem Gerätewechsel direkt auf ein neues Smartphone übertragen werden. Ich
+      habe zu keinem Zeitpunkt Zugriff auf diese Sicherungen. Temporäre Exportdateien im App-Cache
+      sind vom Auto-Backup ausgeschlossen. Du kannst diese Funktion jederzeit in den
+      Android-Einstellungen deaktivieren.
+    </p>
+
+    <h2>7. Speicherdauer und Löschung</h2>
+    <p>
+      Deine in der App erfassten Daten verbleiben auf deinem Gerät, bis du sie innerhalb der App
+      löschst, den App-Speicher in den Android-Einstellungen leerst oder die App deinstallierst.
+      Exportierte Dateien und Backups außerhalb des App-Speichers kannst du jederzeit selbst über
+      die Dateien-App löschen. Bestehende Android-Sicherungen in deinem Google-Konto lassen sich
+      über die Sicherungseinstellungen deines Geräts entfernen.
+    </p>
+
+    <h2>8. Aufruf dieser Webseite (GitHub Pages)</h2>
+    <p>
+      Diese Datenschutzerklärung wird als statische Webseite über <strong>GitHub Pages</strong>
+      bereitgestellt. Beim Aufruf der Seite im Browser können durch GitHub aus technischen Gründen
+      sowie zur Absicherung des Betriebs Zugriffsdaten (z. B. IP-Adresse, Zeitpunkt des Abrufs,
+      Browsertyp und aufgerufene Seite) in Server-Logs verarbeitet werden. Diese Webseite selbst
+      setzt keine Cookies, keine Analyse-Skripte und lädt keine externen Schriftarten. Weitere
+      Informationen findest du in der Datenschutzerklärung von GitHub.
+    </p>
+
+    <h2>9. Deine Rechte</h2>
+    <p>
+      Nach der DSGVO stehen dir grundsätzlich die Rechte auf Auskunft, Berichtigung, Löschung,
+      Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch sowie ein
+      Beschwerderecht bei einer zuständigen Datenschutzaufsichtsbehörde zu. Soweit Daten
+      ausschließlich lokal auf deinem Gerät verarbeitet werden, übst du diese Kontrolle direkt
+      selbst über die App und dein Gerät aus. Für Anfragen per E-Mail (z. B. bei Kontaktaufnahme
+      über die oben genannte Adresse) kannst du dich jederzeit an mich wenden.
+    </p>
+
+    <h2>10. Hinweis zur Nutzung</h2>
+    <p>
+      Stundenkontor dient der persönlichen Dokumentation geleisteter Zeiten und stellt weder ein
+      Lohnabrechnungsprogramm noch eine rechtliche Beratung dar.
+    </p>
+
+    <h2>11. Änderungen dieser Datenschutzerklärung</h2>
+    <p>
+      Ich behalte mir vor, diese Datenschutzerklärung anzupassen, falls sich der Funktionsumfang der
+      App ändert (z. B. bei zukünftigen Erweiterungen) oder neue rechtliche Vorgaben dies erfordern.
+      Die jeweils aktuelle Fassung findest du unter dieser Adresse.
+    </p>
+  </main>
+
+  <footer>
+    Eigenbau Code · Stundenkontor (<code>de.stundenkontor.app</code>) · Stand: Dezember 2026
+  </footer>
 </body>
 </html>
